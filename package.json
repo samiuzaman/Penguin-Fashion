@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "npx tailwindcss -i ./src/input.css -o ./src/style.css --watch",
-    "build": "vite build"
+    "start": "node init && npx tailwindcss -i ./src/input.css -o ./src/style.css --watch",
+    "build": "node init && vite build"
   },
   "keywords": [],
   "author": "",
